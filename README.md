@@ -1,0 +1,2 @@
+# stack
+apps, configurations, projects
