@@ -1,0 +1,34 @@
+{
+  "name": "node-express-mongo",
+  "version": "1.0.0",
+  "description": "node-express-mongo example project",
+  "license": "ISC",
+  "author": "Vijay Hegde",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --experimental-json-modules --exec babel-node index.js",
+    "dev": "nodemon --exec babel-node index.js",
+    "debug": "DEBUG=express:* nodemon --experimental-json-modules --exec babel-node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest",
+    "api",
+    "mongodb"
+  ],
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/node": "^7.28.0",
+    "@babel/preset-env": "^7.28.3",
+    "express-generator": "^4.16.1"
+  }
+}
